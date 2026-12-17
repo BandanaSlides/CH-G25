@@ -1,0 +1,26 @@
+[package]
+name = "airdeck-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Headless Rust broadcast media engine, libmpv wrapper, rundown scheduler, commercial pod state machine, indexer, and cast manager"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+chrono.workspace = true
+walkdir.workspace = true
+directories.workspace = true
+libc.workspace = true
+url.workspace = true
+parking_lot.workspace = true
+crossbeam-channel.workspace = true
+
+[build-dependencies]
+pkg-config = "0.3"
+
+[dev-dependencies]
+tempfile.workspace = true

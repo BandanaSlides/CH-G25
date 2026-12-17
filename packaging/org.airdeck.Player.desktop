@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=AirDeck
+GenericName=Broadcast Media Player
+Comment=Lightweight native Linux media player & custom TV channel broadcast engine powered by Rust + libmpv
+Exec=airdeck %F
+Icon=video-television
+Terminal=false
+Type=Application
+Categories=AudioVideo;Audio;Video;Player;TV;GTK;
+MimeType=video/mp4;video/x-matroska;video/webm;video/quicktime;video/x-msvideo;audio/mpeg;audio/flac;audio/ogg;application/vnd.apple.mpegurl;
+StartupNotify=true
+Keywords=media;player;mpv;tv;channel;broadcast;rundown;cast;
